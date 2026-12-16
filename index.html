@@ -398,7 +398,7 @@ footer{padding:26px max(5vw,20px) 60px;font-size:13.5px;color:var(--soft)}
 <h2>So… can I have <em>the job now?</em></h2>
 <p class="wink">(Worth a try.)</p>
 <p class="lead">If not yet, I'd love another day with the team. I'll close the books and bring plenty more where these came from.</p>
-<div class="cta"><button class="btn w" id="day">Let's do another day<span class="ar">→</span></button><button class="btn o" id="yes">You're hired</button></div>
+<div class="cta"><a class="btn w" id="day" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Second%20trial%20day%3A%20Gavin%20van%20Rooyen&details=Another%20day%20with%20the%20team.%20Gavin%20closes%20the%20books%20and%20brings%20more%20ideas.&location=Balance%2C%20London&add=gavinvr127%40gmail.com" target="_blank" rel="noopener">Let's do another day<span class="ar">→</span></a><a class="btn o" id="yes" href="mailto:gavinvr127@gmail.com?subject=You%20got%20the%20job&body=Hi%20Gavin%2C%0A%0AAfter%20the%20debrief%2C%20the%20answer%20is%20yes%3A%20you%20got%20the%20job.%20Let%27s%20talk%20start%20dates.%0A%0AEmil">You're hired</a></div>
 <div id="reply" aria-live="polite"></div>
 </div></section>
 <footer>Gavin van Rooyen, CA(SA) · PwC-trained, now in outsourced accounting at BDO UK · Every client, company, figure and place on this page is invented for illustration. These ideas are hypotheses, and Balance may already do some of them.</footer>
@@ -642,8 +642,8 @@ let di=0,dt=0;deck.addEventListener('scroll',()=>{clearTimeout(dt);dt=setTimeout
 const dgo=d=>{const i=di=Math.max(0,Math.min(sls.length-1,di+d));$('dcount').textContent=(i+1)+' / '+sls.length;deck.scrollTo({left:sls[i].offsetLeft-deck.offsetLeft,behavior:reduce?'auto':'smooth'})};
 $('dprev').addEventListener('click',()=>dgo(-1));$('dnext').addEventListener('click',()=>dgo(1));
 deck.tabIndex=0;deck.addEventListener('keydown',e=>{if(e.key=='ArrowRight')dgo(1);if(e.key=='ArrowLeft')dgo(-1)});
-$('yes').addEventListener('click',()=>{$('reply').textContent='Brilliant. I\'ll bring biscuits on Monday.'});
-$('day').addEventListener('click',()=>{$('reply').textContent='Perfect. Name the day and I\'ll be there.'});
+$('yes').addEventListener('click',()=>{$('reply').textContent='Brilliant. Just hit send, and I\'ll bring biscuits on Monday.'});
+$('day').addEventListener('click',()=>{$('reply').textContent='Perfect. Pick the day in the invite and I\'ll be there.'});
 }
 
 </script>
