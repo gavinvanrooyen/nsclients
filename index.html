@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gavin's debrief for Balance</title>
+<meta name="description" content="What I noticed on my trial day, and what I'd build next: Companies House, an audit room, client voice notes, an opportunity finder and a campaign idea.">
+<meta property="og:title" content="I haven't really had a chance to debrief with you">
+<meta property="og:description" content="What I noticed on my trial day at Balance, and what I'd build next. Gavin van Rooyen, CA(SA).">
+<meta property="og:image" content="https://gavin-balance-debrief.netlify.app/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="A clean white debrief microsite with sunset accents from an accountant after a work trial at an AI accounting firm. A swipeable solar-system menu of glowing planets leads to a Companies House toolkit, an audit room with a carousel and an animated dashboard on a monitor, a WhatsApp-style chat with voice notes and a live AI assistant, a central London opportunity finder, and five campaign cards. Condensed serif headlines, frosted glass, sunset gradients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--mist:#faf7f4;--ink:#151515;--soft:#6c7077;--line:#1515151a;--sky:#D97D4A;--deep:#c2562a;--lav:#737597;--mau:#785566;--amb:#D97D4A;--org:#D15C26;--ok:#2f7d5b;--warn:#b8771f;--bad:#b8434f;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;margin:0 0 .4em;letter-spacing:-.01em}
+h1 em,h2 em,h3 em{font-style:italic}
+h2{font-size:clamp(40px,8vw,68px);max-width:15ch}h3{font-size:clamp(26px,4vw,32px)}
+p{max-width:60ch;margin:0 0 1em}b,strong{font-weight:500}.soft{color:var(--soft)}.note{font-size:13.5px;color:var(--soft)}
+.band{position:relative;overflow:clip;padding:clamp(64px,10vw,128px) max(5vw,20px)}
+.wrap{max-width:1160px;margin:0 auto;position:relative;z-index:1}
+.grain{background:var(--mist)}
+.sky{color:#fff;background:radial-gradient(45% 35% at 78% 18%,#ffffff2e,transparent 70%),radial-gradient(55% 40% at 20% 75%,#f6b07a4d,transparent 70%),linear-gradient(165deg,#737597 0%,#785566 38%,#a8624f 62%,#D97D4A 84%,#D15C26 100%)}
+.sky p,.sky .eyebrow{text-shadow:0 1px 14px #4a2a3059}.sky::after{content:"";position:absolute;inset:0;background-image:var(--grain);pointer-events:none}
+.eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:14px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:14px;font:400 17px Inter,sans-serif;border:0;border-radius:99px;padding:8px 8px 8px 26px;min-height:56px;cursor:pointer;background:var(--ink);color:#fff;text-decoration:none;transition:transform .2s}
+.btn .ar{width:40px;height:40px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;opacity:.8;transition:transform .3s}
+.btn:hover .ar{transform:translateX(4px)}.btn:active{transform:scale(.96)}
+.btn.w{background:#fff;color:var(--ink)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid #15151533;padding:8px 26px}.btn:hover{box-shadow:0 10px 30px -12px #D15C2699}.btn.o{background:transparent;border:1px solid #ffffffb3;color:#fff;padding:8px 26px}
+.btn.sm{font-size:14.5px;min-height:42px;padding:6px 18px}
+.link{font:inherit;background:none;border:0;border-bottom:1px solid currentColor;padding:4px 0;cursor:pointer;color:inherit}
+.glass{position:relative;background:linear-gradient(150deg,#ffffff8f,#ffffff4d);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);border:1px solid #ffffffb3;border-radius:24px;box-shadow:inset 0 1px 0 #ffffffcc,0 30px 60px -34px #5a3a4080}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(240px circle at var(--mx,30%) var(--my,0%),#ffffff70,transparent 60%);opacity:.8}
+.card{background:#fff;border-radius:22px;box-shadow:0 1px 0 #0000000a,0 20px 40px -30px #0003}
+.pill{font:400 14.5px Inter,sans-serif;border:1px solid var(--line);background:#ffffffb3;color:var(--ink);border-radius:99px;padding:9px 16px;min-height:42px;cursor:pointer;position:relative;overflow:hidden;white-space:nowrap}
+.pill[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tag{display:inline-block;font-size:12.5px;font-weight:500;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.t-ok{background:#e2f0e8;color:var(--ok)}.t-w{background:#f6ecd9;color:var(--warn)}.t-b{background:#f6e1e4;color:var(--bad)}.t-a{background:#f9e7dd;color:#b04a1e}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.18;transform:scale(0);animation:rip .7s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{min-height:100svh;padding-top:28px;display:flex;flex-direction:column}
+.brand{font-family:"Instrument Serif";font-size:30px;position:relative;z-index:2}
+#hero .wrap{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;width:100%}
+#hero h1{font-size:clamp(46px,8.4vw,88px);max-width:12ch}
+#hero .lead{font-size:clamp(17px,2vw,20px);color:var(--soft);max-width:38ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.birds{position:absolute;inset:0;pointer-events:none;z-index:0}
+.bird{position:absolute;animation:fly linear infinite}
+@keyframes fly{from{transform:translateX(-10vw)}to{transform:translateX(110vw)}}
+@media(max-width:860px){#hero .wrap{grid-template-columns:minmax(0,1fr)}#hero{min-height:auto;padding-bottom:20px}.sun{width:76px;height:76px;margin:-38px 0 0 -38px}.sun span{font-size:15px}}
+</style>
+<header id="hero" class="band">
+<div class="brand wrap" style="flex:none;display:block;width:100%">Gavin's debrief</div>
+<div class="wrap">
+<div>
+<h1>I haven't really had a chance to <em>debrief with you.</em></h1>
+<p class="lead">On my trial day I kept my head down and focused on getting the companies closed, so I never got to share what I was noticing along the way. We didn't really get time to debrief from my side, so I hope this helps fill that gap.</p>
+<div class="cta"><a class="btn" href="#found">See my findings<span class="ar">→</span></a><button class="btn ghost" id="openNav">Explore the system</button></div>
+</div>
+<div class="orbit panel" id="orbitHero" aria-label="Section menu: swipe to spin, tap to open"></div>
+</div>
+</header>
+
+<style>
+.orbit{position:relative;height:min(540px,118vw);min-height:440px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;color:#fff}
+.orbit.panel{border-radius:34px;overflow:hidden;background:radial-gradient(50% 40% at 50% 46%,#f8b98a55,transparent 70%),linear-gradient(165deg,#737597 0%,#785566 38%,#a8624f 62%,#D97D4A 84%,#D15C26 100%);box-shadow:0 40px 80px -40px #78556699}
+.orbit svg.rings{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@property --v{syntax:'<number>';inherits:false;initial-value:0}
+.sun{position:absolute;left:50%;top:46%;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:"Instrument Serif";line-height:1;background:radial-gradient(circle at 34% 28%,#ffffffb3 0,#ffffff33 26%,transparent 52%),radial-gradient(circle,#f8c995 0,#D97D4A 55%,#D15C26 100%);box-shadow:0 0 60px 12px #f5a06a66,inset 0 -10px 20px #a8401a55;animation:glow 5s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 90px 22px #f5a06a8c,inset 0 -10px 20px #a8401a55}}
+.sun span{color:#fff;font-size:19px;text-shadow:0 1px 6px #8a3a1a66}
+.body{position:absolute;left:0;top:0;border:0;background:none;padding:0;cursor:pointer;color:inherit;font:inherit;will-change:transform;border-radius:50%}
+.orb{position:relative;display:grid;place-items:center;width:var(--s,56px);height:var(--s,56px);border-radius:50%;background:radial-gradient(circle at 30% 26%,#ffffffe6 0,#ffffff59 14%,transparent 38%),radial-gradient(circle at 65% 75%,var(--c2) 0,var(--c1) 78%);box-shadow:inset -8px -12px 20px #00000038,inset 4px 6px 12px #ffffff55,0 0 26px -2px var(--c1),0 16px 28px -14px #2a141caa}
+.orb svg{width:42%;height:42%;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #0003)}
+.orb.ring::after{content:"";position:absolute;left:-34%;right:-34%;top:36%;height:28%;border-radius:50%;border:2px solid #ffffffb8;border-top-color:transparent;transform:rotate(-16deg);pointer-events:none}
+.orb .moon{position:absolute;inset:-13px;animation:spin 8s linear infinite;pointer-events:none}
+.orb .moon::after{content:"";position:absolute;top:0;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#f3cfb6)}
+.ocap{position:absolute;left:0;right:0;bottom:18px;text-align:center;pointer-events:none;font-size:13.5px;color:#ffffffd9}
+.ocap b{display:block;font-family:"Instrument Serif";font-weight:400;font-size:28px;color:#fff;line-height:1.1}
+#mini{position:fixed;right:14px;top:max(14px,env(safe-area-inset-top));z-index:40;width:46px;height:46px;border-radius:50%;border:1px solid #15151514;box-shadow:0 8px 22px -10px #5a3a4099;cursor:pointer;padding:0;transition:transform .4s,opacity .35s;background:#ffffffe6;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#mini.hide,#mini.scrolling{transform:scale(.6);opacity:0;pointer-events:none}
+#mini i{position:absolute;inset:9px;border-radius:50%;animation:spin 5s linear infinite}
+#mini i::after{content:"";position:absolute;top:-3px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#D15C26}
+#mini b{position:absolute;inset:18px;border-radius:50%;background:radial-gradient(circle,#f8c995,#D97D4A)}
+@keyframes spin{to{transform:rotate(360deg)}}
+#nav{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;padding:22px max(5vw,20px)}
+#nav.open{display:flex}
+#nav .top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+#nav h3{margin:0;font-size:34px}
+#nav .orbit{flex:1;height:auto}
+</style>
+<button id="mini" class="hide" aria-label="Open the section menu"><i></i><b></b></button>
+<div id="nav" class="sky" role="dialog" aria-modal="true" aria-label="Section menu">
+<div class="top"><h3>Where to?</h3><button class="btn w sm" id="closeNav">Close</button></div>
+<div class="orbit" id="orbitNav"></div>
+</div>
+
+<style>
+.finds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.find{padding:28px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;transition:transform .4s cubic-bezier(.16,.8,.2,1)}
+.find:hover{transform:translateY(-6px)}
+.find .n{font-family:"Instrument Serif";font-size:40px;color:#b3b7be;line-height:1}
+.find h3{font-size:28px;margin:0}
+.find .go{margin-top:auto;padding-top:8px;font-weight:400;border-bottom:1px solid var(--line);align-self:flex-start}
+@media(max-width:860px){.finds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="found" class="band grain"><div class="wrap">
+<div class="eyebrow rv">Findings</div>
+<h2 class="rv">Three things I noticed, <em>head down in the ledgers.</em></h2>
+<div class="finds">
+<a class="find card rv" href="#ch"><span class="n">01</span><h3>New clients arrive with a history we don't have.</h3><p class="soft" style="margin:0">Most of it is public on Companies House, and we aren't using it yet.</p><span class="go">A Companies House toolkit →</span></a>
+<a class="find card rv" href="#audit"><span class="n">02</span><h3>Every entry already has its evidence.</h3><p class="soft" style="margin:0">Source document, Bea's reasoning, a named sign-off. That's an audit file waiting to happen.</p><span class="go">An audit room →</span></a>
+<a class="find card rv" href="#chat"><span class="n">03</span><h3>A long client meeting that could have been five messages.</h3><p class="soft" style="margin:0">"What's this payment?" and "can you reconnect Stripe?" don't need a calendar invite.</p><span class="go">Bea, two-way, with voice notes →</span></a>
+</div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 14px;margin-top:26px;scrollbar-width:none}.tabs .pill{flex:none}
+.chbox{padding:clamp(18px,3vw,30px)}
+.chtop{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.chtop .co{font-family:"Instrument Serif";font-size:26px;line-height:1.1}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fld{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 16px;border-radius:16px;background:#ffffffb3;font-size:15px;transition:opacity .4s,transform .4s}
+.fld .k{color:var(--soft);font-size:13px}.fld .v{font-weight:500;grid-column:1}.fld .tag{grid-row:1/3;grid-column:2;align-self:center}
+.fld.wait{opacity:.35;transform:translateY(6px)}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:15px 2px;border-top:1px solid var(--line)}
+.li:first-child{border-top:0}.li b{display:block;font-weight:500}.li .s{font-size:14.5px;color:var(--soft)}
+.meter{display:flex;gap:30px}.meter div{font-size:14px;color:var(--soft)}
+.meter b{display:block;font-family:"Instrument Serif";font-size:clamp(44px,8vw,60px);font-weight:400;line-height:.95;color:var(--ink)}
+.meter b.zero{color:var(--ok)}
+.rc{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,.8fr));gap:6px 14px;align-items:center;padding:14px 6px;border-top:1px solid var(--line);border-radius:12px;transition:background .4s}
+.rc .c{font-variant-numeric:tabular-nums;font-size:15px}.rc .c small{display:block;color:var(--soft);font-size:12.5px}
+.rc .d{grid-column:1/-1;font-size:14.5px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rc.cl{background:#e2f0e8b3}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.more div{padding:22px;font-size:15.5px}.more h3{font-size:24px;margin-bottom:6px}
+@media(max-width:860px){.fields,.more{grid-template-columns:minmax(0,1fr)}.rc{grid-template-columns:repeat(3,minmax(0,1fr))}.rc .n{grid-column:1/-1;font-weight:500}}
+</style>
+<section id="ch" class="band"><div class="wrap">
+<div class="eyebrow">01 · Companies House</div>
+<h2 class="rv">Free public data, <em>put to work.</em></h2>
+<p class="soft">The Companies House API is free. One company number gives us directors, owners, filing history, charges, deadlines and filed accounts. That's enough to power four jobs a consultant does by hand today.</p>
+<div class="tabs rv" role="tablist" id="chTabs"></div>
+<div class="chbox glass rv" id="chBox" style="color:var(--ink)"></div>
+<div class="more">
+<div class="glass rv" style="color:var(--ink)"><h3>Related parties</h3>Officer and owner links show a director's other companies, so related-party and intercompany balances get flagged automatically.</div>
+<div class="glass rv" style="color:var(--ink)"><h3>Deadline engine</h3>Accounts and confirmation statement dates feed every client's calendar and the monthly look-ahead in their pack.</div>
+<div class="glass rv" style="color:var(--ink)"><h3>Ready for 2028</h3>Accounts filing at Companies House goes software-only from April 2028. Filing straight from the reviewed ledger becomes a selling point.</div>
+</div>
+<p class="note" style="margin-top:14px">Sample companies, people and figures, invented for illustration.</p>
+</div></section>
+
+<style>
+#audit{padding-bottom:40px}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin-top:28px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(400px,82%);scroll-snap-align:start;padding:28px;min-height:300px;display:flex;flex-direction:column;color:var(--ink)}
+.slide .big{font-family:"Instrument Serif";font-size:clamp(40px,7vw,54px);line-height:.95;color:var(--deep);margin:auto 0 10px}
+.slide h3{font-size:30px}
+.carnav{display:flex;align-items:center;gap:12px}
+.carnav .dots{display:flex;gap:6px;flex:1}.carnav .dots i{width:8px;height:8px;border-radius:99px;background:#ffffff80;transition:width .3s,background .3s}.carnav .dots i.on{width:24px;background:#fff}
+.carnav button{width:48px;height:48px;border-radius:50%;border:1px solid #ffffffb3;background:#ffffff26;color:#fff;font-size:20px;cursor:pointer}
+</style>
+<section id="audit" class="band sky" style="background:radial-gradient(45% 35% at 80% 12%,#ffffff2e,transparent 70%),linear-gradient(175deg,#737597 0%,#785566 40%,#b0664b 72%,#D97D4A 100%)"><div class="wrap">
+<div class="eyebrow rv" style="color:#ffffffcc">02 · The audit room</div>
+<h2 class="rv">Audit-ready, <em>then audit-easy.</em></h2>
+<p class="rv" style="color:#ffffffe6">Balance already promises audit-ready books. An audit room opens that evidence to the client's auditors in one secure place, so the audit becomes a reason to choose Balance and the door opens to bigger clients.</p>
+<div class="car" id="car">
+<div class="slide glass"><div class="eyebrow">For the client</div><h3>Lower audit fees</h3><p>Audit fees are mostly auditor hours. When every balance already carries its evidence, sign-off and reconciliation, auditors spend less time requesting and checking, and that should show up in the fee.</p><div class="big">Fewer hours</div></div>
+<div class="slide glass"><div class="eyebrow">For the client</div><h3>Less time with auditors</h3><p>No more weeks of email back and forth. Auditors pull samples and evidence themselves, and the founder only answers the questions that need real judgement.</p><div class="big">Self-serve</div></div>
+<div class="slide glass"><div class="eyebrow">For the audit</div><h3>Fieldwork that ends on time</h3><p>Every request has an owner, a due date and a status, so nothing sits in someone's inbox and the sign-off date holds.</p><div class="big">On schedule</div></div>
+<div class="slide glass"><div class="eyebrow">For Balance</div><h3>Bigger clients</h3><p>A company needs an audit once it exceeds two of these: £15m turnover, £7.5m assets, 50 staff (for years starting on or after 6 April 2025). Those are exactly the clients who outgrow a bookkeeper.</p><div class="big">2 of 3</div></div>
+<div class="slide glass"><div class="eyebrow">For Balance</div><h3>Investor-ready startups</h3><p>Smaller companies often need an audit anyway, because their articles or shareholders ask for one, which is common once VCs are on the cap table.</p><div class="big">Earlier</div></div>
+<div class="slide glass"><div class="eyebrow">Why me</div><h3>I've sat on the other side</h3><p>I trained in audit at PwC. I know what auditors chase, why fieldwork drags, and what evidence actually closes a query.</p><div class="big">PwC-trained</div></div>
+</div>
+<div class="carnav"><div class="dots" id="dots"></div><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+</div></section>
+
+<style>
+#desk{background:var(--bg);padding-top:56px}
+.mon{max-width:980px;margin:26px auto 0}
+.bez{background:#1d1f23;border-radius:20px;padding:12px;box-shadow:0 40px 80px -40px #0007,inset 0 0 0 1px #3a3d43}
+.scr{background:#f5f6f8;border-radius:10px;overflow:hidden;display:grid;grid-template-columns:180px minmax(0,1fr);min-height:520px;font-size:14px}
+.neck{width:110px;height:60px;margin:0 auto;background:linear-gradient(90deg,#aeb1b7,#e6e8eb 45%,#c9ccd1 60%,#a9acb2);clip-path:polygon(22% 0,78% 0,92% 100%,8% 100%)}
+.foot{width:240px;height:14px;margin:0 auto;border-radius:8px 8px 14px 14px;background:linear-gradient(#e6e8eb,#a9acb2);box-shadow:0 14px 24px -10px #0005}
+.side{background:#fff;border-right:1px solid #e6e8ec;padding:16px 10px;display:flex;flex-direction:column;gap:4px}
+.side .logo{font-family:"Instrument Serif";font-size:20px;padding:0 8px 12px}
+.side button{font:inherit;text-align:left;border:0;background:none;padding:10px;border-radius:10px;cursor:pointer;color:var(--soft);display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:42px}
+.side button[aria-pressed=true]{background:#fbf1eb;color:var(--ink);font-weight:500}
+.side .ct{flex:none;font-size:11.5px;line-height:1.5;background:#f9e7dd;color:var(--deep);border-radius:99px;padding:0 7px}
+.main{padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.mh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.mh b{font-size:16px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.kp div{background:#fff;border-radius:12px;padding:12px;border:1px solid #e9ebef}
+.kp b{display:block;font-family:"Instrument Serif";font-size:32px;font-weight:400;line-height:1}
+.kp span{font-size:12.5px;color:var(--soft)}
+.pane{background:#fff;border-radius:12px;border:1px solid #e9ebef;padding:6px 14px;flex:1}
+.chart2{position:relative;display:flex;align-items:flex-end;gap:10px;height:190px;padding:26px 0 0;margin-top:6px}.chart2 .gl{position:absolute;inset:26px 0 26px;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}.chart2 .gl i{display:block;border-top:1px dashed #1515151a}.cb2{position:relative;flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:6px;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:inherit}.cb2 i{display:block;height:0;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,#e3a3b0,#b07a92);transition:height 1s cubic-bezier(.2,.8,.2,1) calc(var(--i)*90ms),filter .3s;max-height:calc(100% - 26px)}.chart2.on .cb2 i{height:calc(var(--h) * 1.2px)}.cb2.today i{background:linear-gradient(180deg,#f2a06c,#D15C26)}.cb2.sel i{box-shadow:0 0 0 3px #fff,0 0 0 5px #D97D4A}.cb2 .val{text-align:center;font-family:"Instrument Serif";font-size:20px;line-height:1;opacity:0;transform:translateY(6px);transition:opacity .5s calc(var(--i)*90ms + .5s),transform .5s calc(var(--i)*90ms + .5s)}.chart2.on .cb2 .val{opacity:1;transform:none}.cb2 .dl{font-size:12.5px;color:var(--soft);text-align:center}.cb2.today .dl{color:#c2562a;font-weight:500}.chart{display:flex;align-items:flex-end;gap:10px;height:150px;padding:10px 0}
+.chart .cb{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}.chart .cb i{display:block;background:linear-gradient(#D97D4A,#D15C26);border-radius:6px 6px 2px 2px;transition:height .6s}.chart .cb span{font-size:12px;color:var(--soft);text-align:center}
+.ln{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:10px;border-radius:10px;background:none;border:1px solid transparent;cursor:pointer;font:inherit;text-align:left;color:inherit;min-height:44px}
+.ln[aria-pressed=true]{background:#fbf1eb;border-color:#efc9b4}
+.trail{position:relative;padding-left:22px;margin-top:8px}
+.trail::before{content:"";position:absolute;left:6px;top:10px;bottom:10px;width:2px;background:#f9e7dd}
+.step{position:relative;padding:6px 0 8px;animation:sin .4s both}
+.step::before{content:"";position:absolute;left:-20px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--deep);box-shadow:0 0 0 4px #f9e7dd}
+.step b{display:block}.step span{color:var(--soft)}
+@keyframes sin{from{opacity:0;transform:translateX(-8px)}}
+@media(max-width:760px){.scr{grid-template-columns:minmax(0,1fr);min-height:600px}.side{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border-right:0;border-bottom:1px solid #e6e8ec;padding:8px}.side .logo{display:none}.side button{flex-direction:column;justify-content:center;gap:3px;padding:8px 2px;font-size:13px;text-align:center}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.bez{padding:8px;border-radius:16px}.neck{width:80px;height:36px}.foot{width:170px}}
+</style>
+<section id="desk" class="band"><div class="wrap">
+<div class="eyebrow rv">What the auditor sees</div>
+<h3 class="rv" style="max-width:24ch">A working audit room. <em>Tap around, you're the auditor.</em></h3>
+<div class="mon rv">
+<div class="bez"><div class="scr">
+<div class="side" id="side"></div>
+<div class="main" id="dash"></div>
+</div></div>
+<div class="neck"></div><div class="foot"></div>
+</div>
+<p class="note" style="text-align:center;margin:14px auto 0">Sample client, audit firm and figures, invented for illustration.</p>
+</div></section>
+
+<style>
+#chat .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}.feat>div{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 18px 36px -30px #5a3a4066;transition:transform .3s,box-shadow .3s}.feat>div:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px #D15C2666}.feat>div:last-child{grid-column:1/-1}.feat .ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;margin-bottom:12px;background:linear-gradient(135deg,#D97D4A,#D15C26 55%,#785566);box-shadow:0 8px 18px -8px #D15C26aa}.feat svg{width:21px;height:21px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.feat b{display:block;font-family:"Instrument Serif";font-weight:400;font-size:23px;line-height:1.1;margin-bottom:4px}.feat p{margin:0;font-size:15px;color:var(--soft)}@media(max-width:520px){.feat{grid-template-columns:minmax(0,1fr)}}
+.phone{width:min(380px,100%);justify-self:center;background:#111;border-radius:46px;padding:10px;box-shadow:0 40px 80px -40px #0007}
+.wa{border-radius:38px;overflow:hidden;background:#efeae2;display:flex;flex-direction:column;height:640px;font:400 15px/1.4 -apple-system,"Helvetica Neue",Inter,sans-serif}
+.wah{background:#f7f7f7;display:flex;align-items:center;gap:10px;padding:14px 14px 10px;border-bottom:1px solid #e2e2e2}
+.wah .av{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#f0d2bd 60%,#D97D4A);flex:none;display:grid;place-items:center;font-family:"Instrument Serif";font-size:20px;color:#5a3a40}
+.wah b{display:block;font-weight:600}.wah span{font-size:12.5px;color:#667781}
+.wab{flex:1;overflow-y:auto;padding:12px 10px;display:flex;flex-direction:column;gap:4px;background-color:#efeae2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23d9d2c5' stroke-width='1.2'%3E%3Ccircle cx='14' cy='16' r='5'/%3E%3Cpath d='M50 10l8 8M58 10l-8 8'/%3E%3Cpath d='M20 56q6-8 12 0t12 0'/%3E%3Crect x='56' y='50' width='10' height='12' rx='2'/%3E%3C/g%3E%3C/svg%3E")}
+.day{align-self:center;font-size:12px;background:#fff;color:#667781;padding:4px 10px;border-radius:8px;margin:6px 0;box-shadow:0 1px 1px #0000000f}
+.m{max-width:82%;padding:6px 9px 4px;border-radius:9px;box-shadow:0 1px .5px #0b141a22;position:relative;animation:pop .3s cubic-bezier(.2,.8,.3,1.25)}
+@keyframes pop{from{transform:scale(.9);opacity:0}}
+.m.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}
+.m.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:2px}
+.m .t{float:right;font-size:11px;color:#667781;margin:6px 0 0 10px;display:flex;gap:3px;align-items:center}
+.m .t svg{display:block}
+.m .who{font-size:12.5px;font-weight:600;color:#1f7aec;margin-bottom:2px}
+.vn{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:8px;align-items:center;min-width:250px;padding:2px 0}
+.vn .pa{width:36px;height:36px;border:0;background:none;cursor:pointer;padding:0;display:grid;place-items:center;color:#54656f}
+.vn .ph{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#f0d2bd 60%,#D97D4A);position:relative;display:grid;place-items:center;font-family:"Instrument Serif";color:#5a3a40;font-size:20px}
+.m.out .vn .ph{background:radial-gradient(circle at 35% 30%,#fff,#f0d9b8 60%,#d8b07a)}
+.vn .ph::after{content:"";position:absolute;right:-3px;bottom:-1px;width:16px;height:16px;border-radius:50%;background:#53bdeb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 14a3 3 0 0 0 3-3V5a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z'/%3E%3C/svg%3E") center/10px no-repeat}
+.vn .wf{display:flex;flex-direction:column;gap:3px}
+.vn .bars{display:flex;gap:2px;align-items:center;height:26px;position:relative}
+.vn .bars i{width:3px;border-radius:2px;background:#c3cbd0}
+.vn .bars i.on{background:#34b7f1}
+.m.out .vn .bars i{background:#a9c7a3}.m.out .vn .bars i.on{background:#1f9c5c}
+.vn .meta{display:flex;justify-content:space-between;font-size:11.5px;color:#667781}
+.vn .sp{font:600 11.5px sans-serif;border:0;border-radius:99px;background:#0000000f;padding:2px 7px;cursor:pointer;color:#54656f}
+.tr{font-size:13px;color:#54656f;font-style:italic;border-top:1px solid #0000000d;margin-top:4px;padding-top:4px}
+.typing{align-self:flex-start;background:#fff;border-radius:9px;padding:10px 12px;display:flex;gap:4px}.typing i{width:6px;height:6px;border-radius:50%;background:#9aa;animation:dt 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dt{50%{transform:translateY(-3px);background:#566}}
+.qr{display:flex;gap:6px;overflow-x:auto;padding:8px 10px 0;background:#f7f7f7;scrollbar-width:none;min-height:50px}
+.qr button{flex:none;font:500 13.5px -apple-system,Inter,sans-serif;border:1px solid #d1d7db;background:#fff;color:#008069;border-radius:99px;padding:8px 13px;cursor:pointer;min-height:38px;position:relative;overflow:hidden}
+.wai{display:flex;align-items:center;gap:8px;padding:8px 10px 14px;background:#f7f7f7}
+.wai .in{flex:1;background:#fff;border-radius:99px;padding:10px 14px;color:#8696a0;font-size:14.5px}
+.wai .mic{width:44px;height:44px;border-radius:50%;background:#00a884;display:grid;place-items:center;flex:none;transition:transform .2s}
+.wai .mic.rec{transform:scale(1.25);background:#e0445e;animation:recp 1s infinite}
+@keyframes recp{50%{box-shadow:0 0 0 10px #e0445e33}}
+@media(max-width:860px){#chat .g{grid-template-columns:minmax(0,1fr)}.wa{height:600px}}
+</style>
+<section id="chat" class="band"><div class="wrap g">
+<div>
+<div class="eyebrow rv">03 · The client conversation</div>
+<h2 class="rv">Clear queries <em>in a voice note,</em> not a meeting.</h2>
+<p class="rv soft">Bea already answers clients' questions. The idea is to let her ask them too, on WhatsApp where clients already are. Every open item at month end becomes a message. The client answers however suits them, and the email chains and the meeting go away.</p>
+<div class="feat"><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zM18 11a6 6 0 0 1-12 0M12 17v3"/></svg></span><b>Voice notes, first-class</b><p>Transcribed, matched to the right transaction, and kept as evidence for the file and the auditor.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg></span><b>Bea replies in voice</b><p>A short month-end summary a founder will actually listen to.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 10h8M8 13h5"/></svg></span><b>Then, a live chat</b><p>The thread becomes a ChatGPT-style conversation about the client's own numbers, Try it at the end of the chat: it's a real AI answering.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></svg></span><b>Knows when to hand over</b><p>Director's loans, VAT calls and "can I afford to hire?" go to the consultant with the thread attached.</p></div><div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>Controls built in</b><p>A WhatsApp Business account, authorised contacts only, and audio kept under the firm's retention policy.</p></div></div>
+</div>
+<div class="phone rv"><div class="wa">
+<div class="wah"><span class="av">B</span><div><b>Bea · Balance</b><span id="wstat">online</span></div><button class="pill" id="wreset" style="margin-left:auto;min-height:34px;padding:4px 12px;font-size:12.5px">Restart</button></div>
+<div class="wab" id="wab"></div>
+<div class="qr" id="qr"></div>
+<div class="wai"><form id="askf" class="in" style="padding:0;display:flex"><input id="askq" disabled placeholder="Message" aria-label="Ask Bea anything" autocomplete="off" style="flex:1;border:0;background:none;font:inherit;font-size:16px;padding:10px 14px;outline:none;min-width:0"></form><span class="mic" id="mic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></span></div>
+</div></div>
+</div>
+<p class="note wrap" style="margin-top:18px;text-align:center"><span id="livenote"></span> Sample client and figures; voices are AI-generated.</p>
+</section>
+
+<style>
+#map{padding-bottom:70px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.srcs .pill{flex:none;display:inline-flex;gap:9px;align-items:center;background:#fff}
+.srcs .pill i{width:10px;height:10px;border-radius:50%;background:var(--deep);opacity:.25}
+.srcs .pill[aria-pressed=true]{background:var(--ink);color:#fff}.srcs .pill[aria-pressed=true] i{background:#fff;opacity:1}
+.srcs .pill small{opacity:.7;font-size:12.5px}
+.mapwrap{margin-top:16px;position:relative;border-radius:28px;overflow:hidden;background:#f1f1ee;box-shadow:0 40px 80px -46px #5a3a4099;height:min(620px,140vw);min-height:520px}
+#msvg{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.mctl{position:absolute;top:12px;left:12px;right:12px;z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:8px;pointer-events:none}
+.mctl>*{pointer-events:auto;max-width:100%}
+.mfil{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:5px;border-radius:99px}
+.mfil::-webkit-scrollbar{display:none}
+.mfil .pill{flex:none;min-height:36px;padding:6px 14px;font-size:13.5px;background:#ffffffb3;border-color:transparent}
+.mfil .pill[aria-pressed=true]{background:var(--ink);color:#fff}
+.msl{display:flex;align-items:center;gap:10px;padding:8px 16px;border-radius:99px;font-size:13.5px}
+.msl input{width:130px;accent-color:var(--deep)}
+.sheet{position:absolute;left:12px;right:12px;bottom:12px;max-width:470px;z-index:4;padding:18px 20px;max-height:min(76%,560px);overflow-y:auto;transition:transform .5s cubic-bezier(.16,.8,.2,1),opacity .4s}
+.sheet.hide{transform:translateY(110%);opacity:0;pointer-events:none}
+.sheet .hd{display:flex;gap:14px;align-items:center}
+.ring{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;background:conic-gradient(#D15C26 calc(var(--v)*1%),#f1e4dc 0);transition:--v 1s cubic-bezier(.2,.8,.2,1)}
+.ring span{width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:"Instrument Serif";font-size:24px}
+.evl{list-style:none;padding:0;margin:12px 0 0}
+.evl li{display:grid;grid-template-columns:8.6em minmax(0,1fr) 2.6em;gap:10px;align-items:start;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.evl li.off{opacity:.35}
+.evl .tag{justify-self:start}
+.evl b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.rank{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rank button{width:100%;display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;font:inherit;color:inherit;border:0;background:#fff;border-radius:18px;padding:12px 16px;cursor:pointer;min-height:60px;box-shadow:0 1px 0 #0000000a,0 14px 30px -24px #0003;transition:transform .2s}
+.rank button:active{transform:scale(.98)}
+.rank .r{font-family:"Instrument Serif";font-size:24px;color:#a9aeb6}
+.rank .sc{font-family:"Instrument Serif";font-size:30px;color:var(--deep);line-height:1}
+.rank small{display:block;color:var(--soft);font-size:13px}
+.src{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.src div{padding:22px;font-size:15px}.src h3{font-size:24px;margin-bottom:4px}.src .w{font-family:"Instrument Serif";font-size:40px;color:var(--deep);line-height:1}
+@media(max-width:900px){.src{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.src,.rank{grid-template-columns:minmax(0,1fr)}.sheet{max-height:62%}.evl li{grid-template-columns:minmax(0,1fr) auto}.evl li>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+</style>
+<section id="map" class="band grain"><div class="wrap">
+<div class="eyebrow">04 · Central London</div>
+<h2>An opportunity finder that <em>shows its working.</em></h2>
+<p class="soft">Four public sources, one fit score. Switch a source off and every score recalculates. Tap a business to see the evidence behind its number, line by line.</p>
+<div class="srcs" id="srcs"></div>
+<div class="mapwrap" id="mapwrap">
+<svg id="msvg" viewBox="0 0 1000 760" preserveAspectRatio="none" role="img" aria-label="Stylised map of central London with scored businesses"></svg>
+<div class="mctl">
+<div class="mfil glass" id="mfil"></div>
+<label class="msl glass">Fit score <b id="mslv">50+</b><input type="range" id="msl" min="0" max="90" step="5" value="50"></label>
+</div>
+<div class="sheet glass hide" id="sheet"></div>
+</div>
+<p class="note" style="margin-top:10px">Drag to pan. Stylised map of central London, not to scale. Businesses, scores and evidence are invented for illustration.</p>
+<h3 style="margin-top:34px">Top opportunities right now</h3>
+<ol class="rank" id="rank"></ol>
+<h3 style="margin-top:44px">Where each signal comes from</h3>
+<div class="src">
+<div class="card"><div class="w">30</div><h3>Companies House</h3>Sector, age, size, late filings, share issues (a likely fundraise) and changes of accountant. Free API.</div>
+<div class="card"><div class="w">25</div><h3>Google Places</h3>Category, number of sites and review volume, as a proxy for transaction volume and complexity.</div>
+<div class="card"><div class="w">25</div><h3>Tech stack</h3>Shopify, Stripe, Xero or QuickBooks on their website, and how many channels they sell through.</div>
+<div class="card"><div class="w">20</div><h3>Growth signals</h3>Job ads (especially finance roles), new sites opening and press mentions.</div>
+</div>
+<p class="note" style="margin-top:14px">Points out of 100. Business data only, never personal data. In production this would run on the Google Maps platform so Places data is shown as Google's terms require, with scores syncing to the CRM.</p>
+</div></section>
+
+<style>
+#mkt{background:var(--bg)}
+.deck{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 22px;margin-top:28px;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.sl{flex:0 0 min(440px,84%);scroll-snap-align:start;padding:30px;min-height:400px;display:flex;flex-direction:column;position:relative;border:1px solid var(--line)}
+.sl .no{position:absolute;top:22px;right:26px;font-family:"Instrument Serif";font-size:22px;color:#b3b7be}
+.sl h3{font-size:clamp(30px,4.2vw,38px);max-width:16ch}
+.sl ul{margin:6px 0 0;padding:0;list-style:none}.sl li{padding:10px 0;border-top:1px solid var(--line)}.sl li b{display:block}
+.sl .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.seq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.seq div{background:var(--mist);border-radius:18px;padding:16px}.seq .d{font-family:"Instrument Serif";font-size:30px;line-height:1}
+.mail{border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:14.5px;margin-top:6px}
+.mail .mh2{background:#f4f5f7;padding:12px 16px;display:grid;gap:3px}.mail .mh2 span{color:var(--soft)}
+.mail .mb{padding:16px;line-height:1.55}.mail .mb p{margin:0 0 .8em}
+.mail .opt{font-size:12.5px;color:var(--soft);border-top:1px solid var(--line);padding-top:10px}
+.big2{margin-top:auto;font-family:"Instrument Serif";font-size:clamp(32px,5vw,42px);line-height:1.05;background:linear-gradient(90deg,#785566,#D15C26);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dnav{display:flex;align-items:center;gap:12px;justify-content:flex-end}
+.dnav span{flex:1;font-size:14px;color:var(--soft)}
+.dnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+@media(max-width:700px){.sl{min-height:0}.sl .cols,.seq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="mkt" class="band"><div class="wrap">
+<div class="eyebrow">05 · Marketing</div>
+<h2>One campaign idea, <em>in five cards.</em></h2>
+<p class="soft">My marketing thinking covers SEO content, email signups and targeted campaigns. Here's one example of how they'd fit together.</p>
+<div class="deck" id="deck"><div class="sl card"><span class="no">1</span><div class="eyebrow">The idea</div><h3>When a startup raises, <em>its books suddenly matter.</em></h3><p class="soft">A share allotment filed at Companies House usually means a company has just raised. That's exactly when founders need proper finance help.</p><div class="big2">Right message, right week.</div></div><div class="sl card"><span class="no">2</span><div class="eyebrow">The approach</div><h3>Three useful emails. <em>Then we stop.</em></h3><p class="soft">A post-raise finance checklist, what a first board pack should show, then an invite to Balance's existing 15-minute setup review.</p><div class="big2">Value first, pitch last.</div></div><div class="sl card"><span class="no">3</span><div class="eyebrow">A sample</div><h3><em>"Your post-raise finance checklist"</em></h3><p class="soft">"Congratulations on the new round. After a raise, investors want monthly numbers and a board pack. Here's a one-page checklist of what to have in place…"</p><div class="big2">Plain text, from a real accountant.</div></div><div class="sl card"><span class="no">4</span><div class="eyebrow">Why it's safe</div><h3>Legal, and <em>clearly decent.</em></h3><p class="soft">Limited companies only, which UK rules allow us to email without prior consent. A one-click opt-out in every email, and a separate sending domain.</p><div class="big2">Brand protected.</div></div><div class="sl card"><span class="no">5</span><div class="eyebrow">How we'd know</div><h3>Small pilot, <em>honest answer.</em></h3><p class="soft">About 200 companies over four weeks. Count the calls booked, and pause straight away if complaints rise.</p><div class="big2">200 companies · 4 weeks</div></div></div>
+<div class="dnav"><span id="dcount">1 / 5</span><button id="dprev" aria-label="Previous card">←</button><button id="dnext" aria-label="Next card">→</button></div>
+</div></section>
+
+<style>
+#ask{min-height:90svh;display:flex;align-items:center}
+#ask h2{font-size:clamp(50px,10vw,100px);max-width:12ch;margin-bottom:.15em}
+#ask .wink{font-family:"Instrument Serif";font-style:italic;font-size:clamp(24px,3.4vw,32px);color:#ffffffd9;margin:0 0 22px}
+#ask .lead{color:#ffffffe6;font-size:clamp(18px,2.2vw,22px);max-width:38ch}
+#reply{min-height:1.6em;font-family:"Instrument Serif";font-size:clamp(26px,4vw,34px);margin-top:22px}
+footer{padding:26px max(5vw,20px) 60px;font-size:13.5px;color:var(--soft)}
+</style>
+<section id="ask" class="band sky"><div class="wrap">
+<h2>So… can I have <em>the job now?</em></h2>
+<p class="wink">(Worth a try.)</p>
+<p class="lead">If not yet, I'd love another day with the team. I'll close the books and bring plenty more where these came from.</p>
+<div class="cta"><button class="btn w" id="day">Let's do another day<span class="ar">→</span></button><button class="btn o" id="yes">You're hired</button></div>
+<div id="reply" aria-live="polite"></div>
+</div></section>
+<footer>Gavin van Rooyen, CA(SA) · PwC-trained, now in outsourced accounting at BDO UK · Every client, company, figure and place on this page is invented for illustration. These ideas are hypotheses, and Balance may already do some of them.</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fm=n=>'£'+Math.abs(n).toLocaleString('en-GB');
+
+/* ripple + glass sheen */
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.pill,.qr button');if(!b||reduce)return;const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height)*1.2,sp=document.createElement('span');sp.className='rip';sp.style.cssText=`width:${s}px;height:${s}px;left:${e.clientX-r.left-s/2}px;top:${e.clientY-r.top-s/2}px`;b.appendChild(sp);setTimeout(()=>sp.remove(),750)});
+document.addEventListener('pointermove',e=>{const g=e.target.closest('.glass');if(!g)return;const r=g.getBoundingClientRect();g.style.setProperty('--mx',(e.clientX-r.left)+'px');g.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+
+
+
+/* ---------- Solar-system menu ---------- */
+const IC={ch:'<path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6M3 20h18"/>',audit:'<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5l2 2 3.5-4"/>',chat:'<path d="M4 5h16v11H10l-5 4v-4H4z"/>',map:'<path d="M12 21s-6.5-6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/>',mkt:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/>',ask:'<path d="M12 3.5l2.4 5.6 5.6 2.4-5.6 2.4L12 19.5l-2.4-5.6L4 11.5l5.6-2.4z"/>'};
+const SECS=[['ch','Companies House','#737597','#a7a9cc',52,''],['audit','Audit room','#785566','#ad8b9c',58,'ring'],['chat','Client chat','#D97D4A','#f4b88f',62,'moon'],['map','Opportunity map','#D15C26','#f19a6d',54,''],['mkt','Campaign idea','#8f6177','#c99eac',46,''],['ask','The ask','#d99a5a','#f8d6a8',42,'']];
+function makeOrbit(el,onPick){
+ el.innerHTML='<svg class="rings"></svg><div class="sun"><span>Gavin&rsquo;s<br><em>debrief</em></span></div><div class="ocap"><b></b>Swipe to spin · tap a planet to open</div>';
+ const bodies=SECS.map((s,i)=>{const b=document.createElement('button');b.className='body';b.dataset.id=s[0];b.setAttribute('aria-label',s[1]);b.innerHTML=`<span class="orb ${s[5]=='ring'?'ring':''}" style="--c1:${s[2]};--c2:${s[3]};--s:${s[4]}px"><svg viewBox="0 0 24 24">${IC[s[0]]}</svg>${s[5]=='moon'?'<span class="moon"></span>':''}</span>`;el.appendChild(b);return {el:b,a:i*1.05+.9,i,c:s[2],n:s[1]}});
+ let W=0,H=0,vel=0,drag=null,last=performance.now(),run=false,dir=1,front=-1;
+ const cap=el.querySelector('.ocap b');
+ function rad(i){const max=Math.min(W*.46,H*1.0),min=Math.min(W,H)*.2;const rx=min+(max-min)*i/(SECS.length-1);return [rx,rx*(W<600?.58:.4)]}
+ function rings(){W=el.clientWidth;H=el.clientHeight;const svg=el.querySelector('.rings');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=bodies.map(b=>{const r=rad(b.i);return `<ellipse cx="${W/2}" cy="${H*.46}" rx="${r[0]}" ry="${r[1]}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>`}).join('')+bodies.map((b,i)=>`<path class="tr" data-i="${i}" fill="none" stroke="${b.c}" stroke-width="3" stroke-linecap="round" opacity=".0"/>`).join('');}
+ function place(){let best=-2,bi=0;const svg=el.querySelector('.rings');
+  bodies.forEach(b=>{const [rx,ry]=rad(b.i),cx=W/2,cy=H*.46,x=cx+Math.cos(b.a)*rx,y=cy+Math.sin(b.a)*ry,sn=Math.sin(b.a),d=(sn+1)/2,sc=(.7+d*.45)*(W<600?.85:1);
+   b.el.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%) scale(${sc})`;b.el.style.zIndex=Math.round(d*10)+(sn>0?5:0);b.el.style.opacity=.6+d*.4;
+   if(sn>best){best=sn;bi=b.i}
+   const tr=svg.querySelector(`.tr[data-i="${b.i}"]`);if(tr){let pts=[];for(let k=0;k<=14;k++){const t=b.a+dir*k*.045;pts.push((cx+Math.cos(t)*rx).toFixed(1)+' '+(cy+Math.sin(t)*ry).toFixed(1))}tr.setAttribute('d','M'+pts.join(' L'));tr.setAttribute('opacity',(.25+d*.5).toFixed(2))}});
+  if(bi!==front){front=bi;cap.textContent=SECS[bi][1]}}
+ function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!drag&&Math.abs(vel)>.001){bodies.forEach(b=>b.a-=vel*dt);vel*=.93}place();if(run)requestAnimationFrame(tick)}
+ el.addEventListener('pointerdown',e=>{drag={x:e.clientX,x0:e.clientX,t:e.target.closest('.body'),moved:false};el.setPointerCapture(e.pointerId);vel=0});
+ el.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(e.clientX-drag.x0)>6)drag.moved=true;if(dx)dir=dx>0?1:-1;bodies.forEach(b=>b.a-=dx/(W*.35)*(1-b.i*.06));vel=dx/(W*.35)*30;drag.x=e.clientX;if(reduce)place()});
+ const end=()=>{if(!drag)return;if(!drag.moved&&drag.t)onPick(drag.t.dataset.id);drag=null};
+ el.addEventListener('pointerup',end);el.addEventListener('pointercancel',()=>{drag=null});
+ el.addEventListener('keydown',e=>{const b=e.target.closest('.body');if(b&&(e.key=='Enter'||e.key==' ')){e.preventDefault();onPick(b.dataset.id)}});
+ const ro=new ResizeObserver(()=>{rings();place()});ro.observe(el);
+ return {start(){if(run)return;run=true;last=performance.now();requestAnimationFrame(tick)},stop(){run=false}};
+}
+const go=id=>{closeNav();const t=$(id);if(t)t.scrollIntoView({behavior:reduce?'auto':'smooth'})};
+const oh=makeOrbit($('orbitHero'),go);
+new IntersectionObserver(es=>{es[0].isIntersecting?oh.start():oh.stop();$('mini').classList.toggle('hide',es[0].isIntersecting)}).observe($('orbitHero'));
+let on=null,stt=0;addEventListener('scroll',()=>{$('mini').classList.add('scrolling');clearTimeout(stt);stt=setTimeout(()=>$('mini').classList.remove('scrolling'),450)},{passive:true});
+function openNav(){$('nav').classList.add('open');if(!on)on=makeOrbit($('orbitNav'),go);on.start();$('closeNav').focus()}
+function closeNav(){$('nav').classList.remove('open');on&&on.stop()}
+$('mini').addEventListener('click',openNav);$('openNav').addEventListener('click',openNav);$('closeNav').addEventListener('click',closeNav);
+addEventListener('keydown',e=>{if(e.key=='Escape')closeNav()});
+
+/* ---------- Companies House ---------- */
+const TABS=['Pre-filled onboarding','Client watchlist','Debtor risk','Opening balance tie-out'];let tab=0;
+$('chTabs').innerHTML=TABS.map((t,i)=>`<button class="pill" data-t="${i}" aria-pressed="${i==0}">${t}</button>`).join('');
+const F=[['Company','Northlane Coffee Ltd','ch'],['Sector (SIC)','56102 · Cafés','ch'],['Directors and owners','2 directors, 1 PSC','ch'],['Year end','31 March','ch'],['Last filed accounts','FY2025, small company','ch'],['Charges','1 outstanding, held by the bank','ch'],['Bank and payment feeds','Ask client','ask'],['Previous accountant','Ask client, then request clearance','ask']];
+const W=[['Northlane Coffee','New director appointed','Update KYC and the director\'s loan watch','t-w','Update'],['Kiln Studio','Charge registered by a lender','Check covenants, add the loan to the pack','t-a','Review'],['Loop Cycles','First Gazette notice for strike-off','Accounts overdue. Call the client today','t-b','Call'],['Mira Skincare','Share allotment filed','Update share capital and the cap table','t-a','Update']];
+const D=[['Harbour Events Ltd',4200,'92 days','In liquidation','t-b','Suggest a full provision'],['Brew Supply Co',1850,'45 days','Accounts overdue','t-w','Chase now, watch closely'],['Southbank Offices Ltd',960,'20 days','Active, up to date','t-ok','Normal terms'],['Camden Kitchen Ltd',640,'61 days','New charge registered','t-w','Ask the client about status']];
+const R=[{n:'Cash at bank',a:18420,b:18420,c:18240,cl:'Bank',q:'Uncleared cheque? Query sent to the client.'},{n:'Trade debtors',a:6150,b:6150,c:5890,cl:'Aged list',q:'Credit note not posted? Query sent to the previous accountant.'},{n:'VAT liability',a:3410,b:3240,c:3410,cl:'VAT return',q:'Missing adjustment journal? Query sent to the previous accountant.'},{n:'Director\'s loan',a:2000,b:0,c:2000,cl:'Agreement',q:'Missing from the TB. Journal requested.'},{n:'Fixed assets',a:12300,b:12300,c:12300,cl:'Register'}];
+const rs=R.map(()=>0),done={};let looked=false;
+const diff=r=>Math.max(Math.abs(r.a-r.b),Math.abs(r.a-r.c));
+function chRender(){
+ [...$('chTabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==tab));let h='';
+ if(tab==0)h=`<div class="chtop"><span class="co">Company number 14829301</span><button class="btn sm" id="look">${looked?'Look up again':'Look up'}</button></div><div class="fields">${F.map(f=>`<div class="fld ${looked?'':'wait'}"><span class="k">${f[0]}</span><span class="v">${looked?f[1]:'Waiting for lookup'}</span><span class="tag ${f[2]=='ch'?'t-a':'t-w'}">${f[2]=='ch'?'Companies House':'Ask client'}</span></div>`).join('')}</div><p class="note" style="margin:14px 0 0">The client only answers what the register can't tell us. The director and owner list also feeds the anti-money-laundering checks.</p>`;
+ if(tab==1)h=`<div class="chtop"><span class="co">Alerts across my client portfolio</span><span class="note">From the Companies House streaming API</span></div>${W.map((w,i)=>`<div class="li"><div><b>${w[0]} <span class="tag ${w[3]}">${w[1]}</span></b><span class="s">${w[2]}</span></div>${done['w'+i]?'<span class="tag t-ok">Task created</span>':`<button class="btn sm" data-w="${i}">${w[4]}</button>`}</div>`).join('')}`;
+ if(tab==2)h=`<div class="chtop"><span class="co">Northlane's debtors, checked against the register</span></div>${D.map(d=>`<div class="li"><div><b>${d[0]} · ${fm(d[1])}</b><span class="s">${d[2]} overdue · ${d[5]}</span></div><span class="tag ${d[4]}">${d[3]}</span></div>`).join('')}<p class="note" style="margin:12px 0 0">Evidence for bad-debt provisions, and an early warning the client will thank us for.</p>`;
+ if(tab==3){const open=R.filter((r,i)=>diff(r)&&rs[i]<2),v=open.reduce((m,r)=>m+diff(r),0);
+  h=`<div class="chtop"><div class="meter"><div><b class="${open.length?'':'zero'}">${open.length}</b>differences open</div><div><b class="${v?'':'zero'}">${fm(v)}</b>unexplained</div></div><span class="note" style="max-width:28ch">Opening position at 31 Mar 2026. No first close until it says zero.</span></div>`+
+  R.map((r,i)=>{const d=diff(r),s=rs[i];return `<div class="rc ${s==2?'cl':''}"><span class="n">${r.n}</span><span class="c"><small>Filed accounts</small>${fm(r.a)}</span><span class="c"><small>Previous TB</small>${fm(r.b)}</span><span class="c"><small>${r.cl}</small>${fm(r.c)}</span><div class="d">${!d?'<span class="tag t-ok">Agrees</span>':s==2?'<span class="tag t-ok">Cleared</span> Answer and journal attached':s==1?`<span class="tag t-a">Query sent via Bea</span>${r.q} <button class="link" data-r="${i}">Mark answered</button>`:`<span class="tag t-w">${fm(d)} difference</span><button class="btn sm" data-r="${i}">Raise query</button>`}</div></div>`}).join('')}
+ $('chBox').innerHTML=h}
+$('chTabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){tab=+b.dataset.t;chRender()}});
+$('chBox').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id=='look'){looked=true;chRender();[...$('chBox').querySelectorAll('.fld')].forEach((el,i)=>{el.classList.add('wait');setTimeout(()=>el.classList.remove('wait'),reduce?0:110*i+100)});return}
+ if(b.dataset.w!==undefined){done['w'+b.dataset.w]=1;setTimeout(chRender,160)}
+ if(b.dataset.r!==undefined){rs[+b.dataset.r]++;setTimeout(chRender,160)}});
+chRender();
+
+/* ---------- Carousel ---------- */
+const car=$('car'),slides=[...car.children];
+$('dots').innerHTML=slides.map(()=>'<i></i>').join('');
+function curIdx(){let best=0,bd=1e9;slides.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-car.scrollLeft-car.offsetLeft);if(d<bd){bd=d;best=i}});return best}
+function dots(){const c=curIdx();[...$('dots').children].forEach((d,i)=>d.classList.toggle('on',i==c))}
+car.addEventListener('scroll',()=>requestAnimationFrame(dots),{passive:true});dots();
+const step=d=>{const i=Math.max(0,Math.min(slides.length-1,curIdx()+d));car.scrollTo({left:slides[i].offsetLeft-car.offsetLeft,behavior:reduce?'auto':'smooth'})};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+car.tabIndex=0;car.addEventListener('keydown',e=>{if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});
+
+/* ---------- Audit dashboard ---------- */
+const REQ=[['Bank confirmations','Sent automatically to 2 banks',1],['Trial balance and lead schedules','Mapped to your audit file',1],['Fixed asset additions','Invoice attached to every line',1],['Payroll reconciliation','Matched to HMRC submissions',1],['Revenue cut-off','Stripe payouts 25 Mar to 7 Apr',0],['Board minutes','Waiting on the client',0]];
+const SMP=[
+ {d:'03 Nov',p:'Amazon Business',a:1240,t:[['Source document','Invoice AMZ-55821.pdf, sent by WhatsApp photo on 4 Nov'],['Bea\'s treatment','Fixed assets: equipment. Over the £1,000 capitalisation policy'],['Sign-off','Approved by Gavin, 5 Nov 09:12'],['Bank match','Barclays, 3 Nov, exact amount']],ok:0},
+ {d:'14 Nov',p:'TFR J SMITH',a:2500,t:[['Source document','Client voice note: "Director\'s loan"'],['Bea\'s treatment','Director\'s loan account, flagged as a related party'],['Sign-off','Approved by Gavin, 15 Nov 11:40, after a call'],['Disclosure','In the related-party note']],ok:0},
+ {d:'28 Nov',p:'Bunzl Catering',a:612.8,t:[['Source document','Invoice BZ-20931 from the supplier email feed'],['Bea\'s treatment','Cost of sales. Possible duplicate flagged and resolved'],['Sign-off','Approved by Gavin, 29 Nov 16:05'],['Bank match','Direct debit, 2 Dec']],ok:0}];
+const QS=[['Revenue cut-off','Two Stripe payouts straddle year end. Which period?',0],['Director\'s loan','Is the £2,500 repayable on demand?',0],['Accruals','Support for the £3,100 audit fee accrual?',0]];
+let dv='over',ss=0,tested=39,bsel=4,dseen=false;
+const DAYS=[['Mon',3,'Mon: bank confirmations and the trial balance, sent before the auditors arrived.'],['Tue',5,'Tue: fixed asset additions, each with its invoice attached automatically.'],['Wed',7,'Wed: payroll reconciliation matched to HMRC submissions.'],['Thu',9,'Thu: 12 samples pulled by the auditor directly, with no email needed.'],['Fri',6,'Fri (today): revenue cut-off in progress, board minutes waiting on the client.']];
+function countUp(el){const to=+el.dataset.n,suf=el.dataset.f||'',t0=performance.now();if(reduce){el.textContent=to+suf;return}const f=now=>{const p=Math.min(1,(now-t0)/900),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e)+suf;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function animDash(){if(!dseen||dv!='over')return;$('dash').querySelectorAll('[data-n]').forEach(countUp);requestAnimationFrame(()=>requestAnimationFrame(()=>{const c=$('chart2');c&&c.classList.add('on')}))}
+function dash(){
+ const rd=REQ.filter(r=>r[2]).length,oq=QS.filter(q=>!q[2]).length;
+ $('side').innerHTML=`<div class="logo">Audit room</div>`+[['over','Overview'],['req','Requests',`${rd}/${REQ.length}`],['smp','Samples',tested],['qry','Queries',oq]].map(v=>`<button data-v="${v[0]}" aria-pressed="${dv==v[0]}">${v[1]}${v[2]!==undefined?`<span class="ct">${v[2]}</span>`:''}</button>`).join('');
+ let h=`<div class="mh"><b>Northlane Coffee Ltd · FY2026 audit</b><span class="note">Auditor: Hale &amp; Partners · fieldwork day 3 of 5</span></div>`;
+ if(dv=='over')h+=`<div class="kp"><div><b data-n="${rd}" data-f="/${REQ.length}">${rd}/${REQ.length}</b><span>Requests delivered</span></div><div><b data-n="${tested}">${tested}</b><span>Samples tested</span></div><div><b data-n="${oq}">${oq}</b><span>Open queries</span></div><div><b data-n="${Math.max(1,6-rd+oq)}" data-f="d">${Math.max(1,6-rd+oq)}d</b><span>Est. to sign-off</span></div></div><div class="pane"><div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:10px"><b>Evidence delivered by day</b><span class="note">this week</span></div><div class="chart2" id="chart2"><div class="gl"><i></i><i></i><i></i></div>${DAYS.map((d,i)=>`<button class="cb2 ${i==bsel?'sel':''} ${i==4?'today':''}" data-b="${i}" style="--i:${i};--h:${d[1]*10}"><span class="val">${d[1]}</span><i></i><span class="dl">${d[0]}</span></button>`).join('')}</div><p class="note" style="margin:4px 0 10px;min-height:2.6em">${DAYS[bsel][2]}</p></div>`;
+ if(dv=='req')h+=`<div class="pane">${REQ.map((r,i)=>`<div class="li"><div><b>${r[0]}</b><span class="s">${r[1]}</span></div>${r[2]?'<span class="tag t-ok">Delivered</span>':`<button class="btn sm" data-q="${i}">Send</button>`}</div>`).join('')}</div>`;
+ if(dv=='smp'){const s=SMP[ss];h+=`<div class="pane">${SMP.map((l,i)=>`<button class="ln" data-s="${i}" aria-pressed="${i==ss}"><span class="note">${l.d}</span><span>${l.p}${l.ok?' <span class="tag t-ok">Tested</span>':''}</span><b>£${l.a.toLocaleString('en-GB',{minimumFractionDigits:2})}</b></button>`).join('')}<div class="trail">${s.t.map((x,i)=>`<div class="step" style="animation-delay:${reduce?0:i*.1}s"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>${s.ok?'':`<button class="btn sm" data-ok="${ss}" style="margin:6px 0 10px">Mark as tested</button>`}</div>`}
+ if(dv=='qry')h+=`<div class="pane">${QS.map((q,i)=>`<div class="li"><div><b>${q[0]}</b><span class="s">${q[1]}</span></div>${q[2]?'<span class="tag t-ok">Answered with evidence</span>':`<button class="btn sm" data-a="${i}">Answer with evidence</button>`}</div>`).join('')}</div>`;
+ $('dash').innerHTML=h}
+$('side').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){dv=b.dataset.v;dash();animDash()}});
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){dseen=true;animDash();o.disconnect()}},{threshold:.35}).observe(document.querySelector('#desk .mon'));
+$('dash').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.b){bsel=+b.dataset.b;dash();$('chart2').classList.add('on');return}
+ if(b.dataset.q)REQ[+b.dataset.q][2]=1;if(b.dataset.s)ss=+b.dataset.s;if(b.dataset.ok){SMP[+b.dataset.ok].ok=1;tested++}if(b.dataset.a)QS[+b.dataset.a][2]=1;setTimeout(dash,120)});
+dash();
+
+/* ---------- WhatsApp chat with real audio + live Bea ---------- */
+const tick='<svg width="16" height="11" viewBox="0 0 16 11"><path d="M1 6l3 3 6-7M6 9l1 1 7-8" fill="none" stroke="#53bdeb" stroke-width="1.6" stroke-linecap="round"/></svg>';
+let clock=9*60+12;const tm=()=>{clock+=1;return `${String(Math.floor(clock/60)).padStart(2,'0')}:${String(clock%60).padStart(2,'0')}`};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let playing=null;
+const PLAY='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>',PAUSE='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+const mmss=t=>`${Math.floor(t/60)}:${String(Math.round(t%60)).padStart(2,'0')}`;
+function voiceHTML(){return `<div class="vn"><button class="pa" aria-label="Play voice note">${PLAY}</button><span class="ph"></span><div class="wf"><div class="bars">${Array.from({length:30},(_,i)=>`<i style="height:${18+Math.round(Math.abs(Math.sin(i*1.3)*Math.cos(i*.37))*82)}%"></i>`).join('')}</div><div class="meta"><span class="dur"></span><button class="sp">1×</button></div></div></div>`}
+function bindVoice(m,src,init,secs){
+ const pa=m.querySelector('.pa'),bars=[...m.querySelectorAll('.bars i')],sp=m.querySelector('.sp'),dur=m.querySelector('.dur');let rate=1,raf=0,au=null;
+ m.querySelector('.ph').textContent=init;dur.textContent=mmss(secs);
+ const stop=()=>{cancelAnimationFrame(raf);if(au){au.pause();au.currentTime=0}pa.innerHTML=PLAY;bars.forEach(b=>b.classList.remove('on'));dur.textContent=mmss(secs);if(playing===stop)playing=null};
+ sp.addEventListener('click',e=>{e.stopPropagation();rate=rate==1?1.5:rate==1.5?2:1;sp.textContent=rate+'×';if(au)au.playbackRate=rate});
+ pa.addEventListener('click',()=>{
+  if(playing===stop){stop();return}
+  if(playing)playing();
+  if(!au){au=new Audio(src);au.preload='auto';au.addEventListener('ended',stop)}
+  au.playbackRate=rate;playing=stop;pa.innerHTML=PAUSE;
+  const anim=()=>{const d=au.duration||secs,p=Math.min(1,au.currentTime/d);bars.forEach((b,i)=>b.classList.toggle('on',i/bars.length<p));dur.textContent=mmss(au.currentTime);if(playing===stop)raf=requestAnimationFrame(anim)};
+  au.play().then(()=>{raf=requestAnimationFrame(anim)}).catch(()=>{stop();dur.textContent='Tap again'});
+ })}
+function msg(dir,html,opts={}){const m=document.createElement('div');m.className='m '+dir;m.innerHTML=html+`<span class="t">${tm()}${dir=='out'?tick:''}</span><div style="clear:both"></div>`;$('wab').appendChild(m);$('wab').scrollTop=$('wab').scrollHeight;return m}
+function voice(dir,src,text,init,secs){const m=msg(dir,voiceHTML());bindVoice(m,src,init,secs);const d=document.createElement('div');d.className='tr';d.textContent='Transcript: "'+text+'"';m.insertBefore(d,m.querySelector('.t'));return m}
+function typing(cb,ms){$('wstat').textContent='typing…';const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';$('wab').appendChild(t);$('wab').scrollTop=$('wab').scrollHeight;setTimeout(()=>{t.remove();$('wstat').textContent='online';cb()},reduce?0:(ms||900))}
+const VN1='Hey Bea. Yeah, that two and a half grand to J Smith was me. I moved some money across for the new grinder. Just put it down as a director\'s loan.';
+const VN2='Morning! The Amazon receipt\'s in my email, I\'ll forward it tonight. Sorry, it\'s been mad with the Christmas rush.';
+const BEA='Hi Sam, it\'s Bea. November\'s all closed. Revenue is up eight percent, your margin dipped about two points because of shipping costs, and three invoices are over thirty days. Nothing needs you today. Gavin will send your pack on Friday.';
+const STEPS=[
+ {q:[['Send voice note',()=>{rec(()=>{voice('out','vn1.mp3',VN1,'S',10);typing(()=>{msg('in','Got it. Coded to your director\'s loan account and flagged for Gavin to confirm. Your voice note is saved as evidence.');next()},1300)})}],['Reply: paid a freelancer',()=>{msg('out','Paid a freelancer');typing(()=>{msg('in','Thanks. Can you snap their invoice? Gavin will check whether it needs to go through payroll.');next()})}]],ask:'Next one: Amazon Business, £1,240 on 3 Nov. I can\'t find a receipt.'},
+ {q:[['Send photo',()=>{msg('out','<div style="width:200px;height:120px;border-radius:6px;background:repeating-linear-gradient(#fff 0 9px,#eee 9px 11px);display:grid;place-items:center;color:#888;font-size:13px">receipt.jpg</div>');typing(()=>{msg('in','Matched: espresso grinder, £1,240 including VAT. It\'s over your £1,000 threshold, so it\'s set up as a fixed asset.');next()})}],['Send voice note',()=>{rec(()=>{voice('out','vn2.mp3',VN2,'S',7);typing(()=>{msg('in','No rush. Forward it to receipts@ and I\'ll match it automatically. I\'ll nudge you on Friday if it\'s not in.');next()},1300)})}]],ask:'Last one: your Stripe connection stopped on 28 Oct. Want me to walk you through reconnecting?'},
+ {q:[['Yes, show me',()=>{msg('out','Yes, show me');typing(()=>{msg('in','Easy:<br>1. Tap the link I just sent<br>2. Approve read-only access for Balance<br>3. Come back here<br><br><b>Connected.</b> 23 payouts imported and the October gap is closed.');next()})}],['Remind me tomorrow',()=>{msg('out','Remind me tomorrow');typing(()=>{msg('in','Will do, at 9am. It takes about 90 seconds.');next()})}]],ask:null}
+];
+let si=0;
+function rec(cb){$('qr').innerHTML='';$('mic').classList.add('rec');setTimeout(()=>{$('mic').classList.remove('rec');cb()},reduce?0:1200)}
+function showQ(){const s=STEPS[si];$('qr').innerHTML=s?s.q.map((q,i)=>`<button data-i="${i}">${q[0]}</button>`).join(''):(sample?'<button data-s="Can I afford to hire a barista?">Can I afford to hire a barista?</button><button data-s="How much VAT do I owe?">How much VAT do I owe?</button><button data-s="Should I open a second site?">Should I open a second site?</button>':'')}
+function next(){const s=STEPS[si];si++;
+ setTimeout(()=>typing(()=>{
+  if(s.ask){msg('in',esc(s.ask));showQ();return}
+  voice('in','bea.mp3',BEA,'B',13);msg('in',sample?'That\'s November done, with no meeting needed. Ask me anything about your numbers.':'That\'s November done, with no meeting needed.');showQ()}),reduce?0:500)}
+$('qr').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s){ask(b.dataset.s);return}const f=STEPS[si].q[+b.dataset.i][1];$('qr').innerHTML='';f()});
+function startChat(){if(playing)playing();$('wab').innerHTML='<div class="day">Today</div>';clock=9*60+12;si=0;hist=[];msg('in','Morning Sam! Three quick ones to close November. Should take two minutes.');msg('in','First: £2,500 to J SMITH on 14 Nov. What was it?');showQ()}
+/* live Bea */
+let sample=null,hist=[],busyAsk=false;
+const CTX=`You are Bea, the AI finance assistant at Balance, a UK accounting firm. You are chatting on WhatsApp with Sam, founder of Northlane Coffee Ltd, a café with online bean sales in Shoreditch, London. This is a demo with sample data.
+Client data (sample): year end 31 March. November revenue £38,400 (up 8% on October). Gross margin 62%, down 2 points due to shipping costs on online orders. Cash at bank £41,200. Monthly overheads about £27,000 including payroll of £14,800 for 6 staff. Three wholesale invoices over 30 days totalling £2,950. VAT for Nov to Jan about £3,200, due 7 March. Corporation tax for FY2026 about £11,400, due 1 January. Director's loan: Sam owes the company £2,500. Bought a £1,240 espresso grinder in November (fixed asset). Sam's consultant is Gavin, a chartered accountant.
+Rules: reply in British English, WhatsApp style, under 70 words, warm and plain. Use only the data above and simple arithmetic; say figures are estimates. Never invent facts. For anything needing professional judgement (hiring, tax planning, director's loans, a second site, borrowing) give a short view, then say Gavin will follow up. If asked about anything unrelated to Sam's business finances, gently steer back. No markdown, no lists longer than 3 lines.`;
+async function initLive(){try{const r=await fetch('/api/bea');const j=r.ok?await r.json():{};if(j.ok)sample=async()=>{const x=await fetch('/api/bea',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:lastQ,history:hist.slice(-6)})});const y=await x.json().catch(()=>({}));if(!x.ok)throw {code:x.status==429?'rate_limited':'error'};return {text:y.text||''}}}catch(e){sample=null}
+ if(sample){$('askq').disabled=false;$('askq').placeholder='Ask Bea anything (live AI)';$('livenote').textContent='Live AI is on: type any question to Bea, or tap a suggestion at the end of the chat.';if(si>=STEPS.length)showQ()}}
+let lastQ='';async function ask(q){if(!sample||busyAsk||!q.trim())return;busyAsk=true;lastQ=q.slice(0,300);$('qr').innerHTML='';
+ const mo=msg('out','');mo.insertBefore(document.createTextNode(q),mo.firstChild);
+ $('wstat').textContent='typing…';const mi=msg('in','');const sp=document.createElement('span');sp.textContent='…';mi.insertBefore(sp,mi.firstChild);
+ const convo=hist.slice(-6).map(h=>(h.r=='u'?'Sam: ':'Bea: ')+h.t).join('\n');
+ try{const r=await sample(CTX+'\n\nConversation so far:\n'+(convo||'(none)')+'\n\nSam: '+q+'\n\nReply as Bea:',{cache:false,modelTier:'quick',onText:({text})=>{sp.textContent=text;$('wab').scrollTop=$('wab').scrollHeight}});
+  sp.textContent=r.text;hist.push({r:'u',t:q},{r:'b',t:r.text})}
+ catch(err){sp.textContent=err&&err.code=='rate_limited'?'I\'m a bit busy, try again in a moment.':err&&err.code=='not_granted'?'Live answers are switched off in this view.':'Sorry, I couldn\'t answer that just now.';if(err&&err.code=='not_granted'){sample=null;$('askq').disabled=true}}
+ $('wstat').textContent='online';busyAsk=false;$('wab').scrollTop=$('wab').scrollHeight;showQ()}
+$('askf').addEventListener('submit',e=>{e.preventDefault();const q=$('askq').value;$('askq').value='';ask(q)});
+$('wreset').addEventListener('click',startChat);startChat();setTimeout(initLive,0);
+
+/* ---------- Opportunity finder ---------- */
+const SV='http://www.w3.org/2000/svg';
+const SRC=[['ch','Companies House',30],['pl','Google Places',25],['te','Tech stack',25],['gr','Growth signals',20]];const son={ch:1,pl:1,te:1,gr:1};
+const OPP=[
+ {n:'Fold & Fern',k:'E-commerce',a:'Shoreditch',x:640,y:250,s:[27,20,24,18],d:['Incorporated 2021 · share allotment filed in October (likely raise)','Showroom · 4.7★ from 410 reviews','Shopify, Stripe and Klarna · 3 sales channels','Hiring a finance assistant · second site opening']},
+ {n:'Kiln & Co Studio',k:'Retail',a:'Clerkenwell',x:505,y:215,s:[18,21,20,12],d:['Incorporated 2019 · accounts filed late once','2 shops · 4.6★ from 380 reviews','Shopify POS and Xero','Steady, no new hiring']},
+ {n:'Harbour & Vine',k:'Hospitality',a:'Southwark',x:540,y:470,s:[22,24,12,16],d:['Group of 3 companies · intercompany balances','3 sites · high evening volume','SumUp and an online booking system','Fourth site under construction']},
+ {n:'Brightloop Labs',k:'Software',a:'Old Street',x:585,y:205,s:[26,10,25,20],d:['Seed-funded · changed accountant in 2025','Office only, no walk-in trade','Stripe Billing, QuickBooks and HubSpot','6 open roles including Head of Finance']},
+ {n:'Atlas Physio',k:'Professional services',a:'Marylebone',x:235,y:250,s:[14,19,8,8],d:['Trading since 2016 · small company','1 clinic · 4.9★ from 220 reviews','Practice software, no accounting stack found','No growth signals']},
+ {n:'Mira Skincare',k:'E-commerce',a:'Soho',x:340,y:300,s:[24,12,25,19],d:['Investor-backed · recent share allotment','Pop-up shop and online','Shopify, Amazon and Stripe · sells into the EU','Hiring ops and growth roles']},
+ {n:'Common Room Café',k:'Hospitality',a:'Bermondsey',x:690,y:500,s:[12,20,9,9],d:['Incorporated in 2026','1 site · 4.5★ from 95 reviews','Square','Too early to tell']},
+ {n:'Field Notes Agency',k:'Professional services',a:'Farringdon',x:455,y:270,s:[19,11,16,13],d:['10 years trading · accounts due in 40 days','Office only','Xero and Harvest','Hiring 2 designers']},
+ {n:'Tidewater Coffee',k:'Hospitality',a:'Wapping',x:780,y:410,s:[20,22,14,17],d:['Accounts overdue · may need a new accountant','2 sites · 4.6★','Square, plus Shopify for online beans','New roastery opening']},
+ {n:'Northbank Lighting',k:'E-commerce',a:'King\'s Cross',x:430,y:140,s:[21,15,22,11],d:['Incorporated 2020','Showroom · 4.4★','Shopify and Amazon','Flat headcount']}
+];
+let kf='All',minS=50,sel=-1;
+const score=o=>{let a=0,m=0;SRC.forEach((s,i)=>{if(son[s[0]]){a+=o.s[i];m+=s[2]}});return m?Math.round(a/m*100):0};
+const vis=o=>(kf=='All'||o.k==kf)&&score(o)>=minS;
+function el(tag,a,parent){const e=document.createElementNS(SV,tag);for(const k in a)e.setAttribute(k,a[k]);parent&&parent.appendChild(e);return e}
+function base(){
+ const s=$('msvg');s.innerHTML='';
+ el('rect',{width:1000,height:760,fill:'#f1f1ee'},s);
+ [['M60 200 C120 170 220 180 230 230 S200 330 140 330 S40 280 60 200Z','Hyde Park',140,262],['M220 40 C280 20 360 40 360 90 S320 150 260 145 S190 90 220 40Z','Regent\'s Park',290,92],['M290 380 C320 370 370 372 372 392 S330 414 300 410 S272 390 290 380Z','',0,0],['M800 80 C860 60 930 80 925 125 S860 170 820 160 S770 110 800 80Z','Victoria Park',862,122],['M730 540 C770 520 820 535 815 570 S770 610 740 600 S700 560 730 540Z','',0,0]].forEach(p=>{el('path',{d:p[0],fill:'#dfeadb'},s);if(p[1]){const t=el('text',{x:p[2],y:p[3],'text-anchor':'middle','font-size':13,fill:'#6f8f68','font-family':'Inter'},s);t.textContent=p[1]}});
+ ['M0 165 C200 150 420 140 640 170 S900 190 1000 180','M0 275 C150 270 300 262 460 268','M440 150 C470 210 540 250 620 270','M620 290 C720 300 860 330 1000 340','M380 150 C390 230 395 300 400 360','M560 360 C550 480 530 620 520 760','M600 420 C660 520 720 640 770 760','M0 420 C120 410 220 400 320 395','M640 170 C640 260 650 330 660 380','M240 0 C250 120 245 240 240 330','M740 0 C730 140 720 260 700 360'].forEach(d=>{el('path',{d,stroke:'#e3e3de',fill:'none','stroke-width':11,'stroke-linecap':'round'},s);el('path',{d,stroke:'#fff',fill:'none','stroke-width':7,'stroke-linecap':'round'},s)});
+ const river='M-20 640 C120 600 230 560 300 470 C340 410 360 370 420 352 C480 336 540 350 600 368 C660 386 720 392 770 420 C820 450 830 520 860 590 C880 640 920 650 950 600 C975 560 990 520 1030 500';
+ el('path',{d:river,stroke:'#c2d9ee',fill:'none','stroke-width':40,'stroke-linecap':'round'},s);el('path',{d:river,stroke:'#b2cfea',fill:'none','stroke-width':30,'stroke-linecap':'round'},s);
+ el('path',{id:'rv',d:'M-20 610 C120 572 230 532 300 445 C340 385 360 345 420 327 C480 311 540 325 600 343',fill:'none'},s);
+ const rt=el('text',{'font-size':15,fill:'#6f95bd','font-style':'italic','font-family':'Instrument Serif, serif'},s);rt.innerHTML='<textPath href="#rv" startOffset="40%">River Thames</textPath>';
+ [['Marylebone',215,205],['Fitzrovia',330,205],['King\'s Cross',430,100],['Clerkenwell',505,180],['Shoreditch',665,222],['Soho',300,350],['The City',560,318],['Whitechapel',750,300],['Southwark',470,520],['Bermondsey',700,545],['Wapping',800,385],['Canary Wharf',890,520],['Westminster',300,505],['Lambeth',380,600]].forEach(a=>{const t=el('text',{x:a[1],y:a[2],'text-anchor':'middle','font-size':12.5,'font-weight':500,fill:'#a3a198','font-family':'Inter','letter-spacing':'.05em'},s);t.textContent=a[0].toUpperCase()});
+ el('g',{id:'lay'},s);
+}
+const col=t=>t>=75?'#D15C26':t>=60?'#D97D4A':'#b3b0c9';
+function draw(){const g=$('msvg').querySelector('#lay');g.innerHTML='';
+ OPP.map((o,i)=>({o,i,t:score(o)})).sort((a,b)=>a.t-b.t).forEach(({o,i,t})=>{const v=vis(o),r=9+t/10;const gg=el('g',{class:'opp','data-o':i,opacity:v?1:.14,style:'cursor:pointer'},g);
+  if(i==sel)el('circle',{cx:o.x,cy:o.y,r:r+10,fill:col(t),opacity:.2},gg);
+  el('circle',{cx:o.x,cy:o.y+3,r,fill:'#00000018'},gg);el('circle',{cx:o.x,cy:o.y,r,fill:col(t),stroke:'#fff','stroke-width':3},gg);
+  const tx=el('text',{x:o.x,y:o.y+4.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:'#fff','font-family':'Inter'},gg);tx.textContent=t;
+  if(v&&(i==sel||t>=75)){const l=el('text',{x:o.x,y:o.y-r-8,'text-anchor':'middle','font-size':13,'font-weight':600,fill:'#222',stroke:'#f1f1ee','stroke-width':4,'paint-order':'stroke','font-family':'Inter'},gg);l.textContent=o.n}
+  el('circle',{cx:o.x,cy:o.y,r:r+14,fill:'transparent'},gg)})}
+function sheet(){const o=OPP[sel];if(!o){$('sheet').classList.add('hide');return}const t=score(o);
+ $('sheet').innerHTML=`<div class="hd"><span class="ring" style="--v:0"><span data-n="${t}">0</span></span><div style="flex:1"><h3 style="margin:0;font-size:28px">${esc(o.n)}</h3><span class="note">${esc(o.k)} · ${esc(o.a)}</span></div><button class="pill" id="sx" style="min-height:36px;padding:4px 12px">Close</button></div><ul class="evl">${SRC.map((s,i)=>`<li class="${son[s[0]]?'':'off'}"><span class="tag t-a">${s[1]}</span><span>${esc(o.d[i])}</span><b>${o.s[i]}/${s[2]}</b></li>`).join('')}</ul><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn sm" id="intro">Draft an intro</button></div><p class="note" id="introtxt" style="margin:10px 0 0"></p>`;
+ $('sheet').classList.remove('hide');const rg=$('sheet').querySelector('.ring');requestAnimationFrame(()=>requestAnimationFrame(()=>{rg.style.setProperty('--v',t);countUp(rg.querySelector('[data-n]'))}))}
+function rank(){const L=OPP.map((o,i)=>({o,i,t:score(o)})).filter(x=>vis(x.o)).sort((a,b)=>b.t-a.t).slice(0,6);
+ $('rank').innerHTML=L.length?L.map((x,n)=>`<li><button data-o="${x.i}"><span class="r">${n+1}</span><span><b>${esc(x.o.n)}</b><small>${esc(x.o.k)} · ${esc(x.o.a)} · ${esc(x.o.d[[0,1,2,3].sort((a,b)=>x.o.s[b]/SRC[b][2]-x.o.s[a]/SRC[a][2]).find(j=>son[SRC[j][0]])??0])}</small></span><span class="sc">${x.t}</span></button></li>`).join(''):'<li class="note">Nothing matches. Lower the fit score or switch a source back on.</li>'}
+function all(){draw();sheet();rank()}
+$('srcs').innerHTML=SRC.map(s=>`<button class="pill" data-src="${s[0]}" aria-pressed="true"><i></i>${s[1]} <small>${s[2]} pts</small></button>`).join('');
+$('srcs').addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(!b)return;const k=b.dataset.src;if(son[k]&&Object.values(son).filter(Boolean).length==1)return;son[k]=son[k]?0:1;b.setAttribute('aria-pressed',!!son[k]);all()});
+$('mfil').innerHTML=['All','E-commerce','Hospitality','Software','Retail','Professional services'].map(k=>`<button class="pill" data-k="${k}" aria-pressed="${k==kf}">${k}</button>`).join('');
+$('mfil').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;kf=b.dataset.k;[...$('mfil').children].forEach(c=>c.setAttribute('aria-pressed',c.dataset.k==kf));all()});
+$('msl').addEventListener('input',e=>{minS=+e.target.value;$('mslv').textContent=minS+'+';all()});
+$('sheet').addEventListener('click',e=>{const o=OPP[sel];if(e.target.id=='sx'){sel=-1;all()}
+ if(e.target.id=='intro')$('introtxt').textContent=`"Hi, I'm Gavin from Balance, the AI accounting firm round the corner. We help ${o.k.toLowerCase()} businesses like ${o.n} close their books in days, with a named accountant signing everything off. Worth a 15-minute coffee?"`});
+$('rank').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;sel=+b.dataset.o;const o=OPP[sel];vb.x=o.x-vb.w/2;vb.y=o.y-vb.h/2;clampV();all();$('mapwrap').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})});
+base();if(innerWidth>700)sel=0;
+const vb={x:0,y:0,w:1000,h:760};let pan=null,panned=false;
+function fit(){const sv=$('msvg'),cw=sv.clientWidth,ch=sv.clientHeight;if(!cw)return;const sc=Math.max(cw/1000,ch/760);vb.w=cw/sc;vb.h=ch/sc;clampV()}
+function clampV(){vb.x=Math.max(0,Math.min(1000-vb.w,vb.x));vb.y=Math.max(0,Math.min(760-vb.h,vb.y));$('msvg').setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)}
+const mro=new ResizeObserver(()=>{const first=!vb.set;fit();if(first){vb.set=1;vb.x=560-vb.w/2;vb.y=300-vb.h/2;clampV()}});mro.observe($('msvg'));
+$('msvg').addEventListener('pointerdown',e=>{pan={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y};panned=false});
+addEventListener('pointermove',e=>{if(!pan)return;const k=vb.w/$('msvg').clientWidth,dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(Math.abs(dx)+Math.abs(dy)>6)panned=true;vb.x=pan.vx-dx*k;vb.y=pan.vy-dy*k;clampV()});
+addEventListener('pointerup',()=>{pan=null});addEventListener('pointercancel',()=>{pan=null});
+$('msvg').addEventListener('click',e=>{if(panned){panned=false;return}const g=e.target.closest('[data-o]');sel=g?+g.dataset.o:-1;all()});
+all();
+
+/* ---------- campaign deck + ask ---------- */
+const deck=$('deck'),sls=[...deck.children];
+const dIdx=()=>{let b=0,bd=1e9;sls.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-deck.scrollLeft-deck.offsetLeft);if(d<bd){bd=d;b=i}});return b};
+deck.addEventListener('scroll',()=>requestAnimationFrame(()=>{$('dcount').textContent=(dIdx()+1)+' / '+sls.length}),{passive:true});
+let di=0,dt=0;deck.addEventListener('scroll',()=>{clearTimeout(dt);dt=setTimeout(()=>{di=dIdx()},140)},{passive:true});
+const dgo=d=>{const i=di=Math.max(0,Math.min(sls.length-1,di+d));$('dcount').textContent=(i+1)+' / '+sls.length;deck.scrollTo({left:sls[i].offsetLeft-deck.offsetLeft,behavior:reduce?'auto':'smooth'})};
+$('dprev').addEventListener('click',()=>dgo(-1));$('dnext').addEventListener('click',()=>dgo(1));
+deck.tabIndex=0;deck.addEventListener('keydown',e=>{if(e.key=='ArrowRight')dgo(1);if(e.key=='ArrowLeft')dgo(-1)});
+$('yes').addEventListener('click',()=>{$('reply').textContent='Brilliant. I\'ll bring biscuits on Monday.'});
+$('day').addEventListener('click',()=>{$('reply').textContent='Perfect. Name the day and I\'ll be there.'});
+}
+
+</script>
+</body>
+</html>
